@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663097981747",
+    "project_id": "fancher-25550",
+    "storage_bucket": "fancher-25550.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663097981747:android:51dd0edac9e5176a83dc46",
+        "android_client_info": {
+          "package_name": "com.example.fancher_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDe6bqgZqYYSpGEOluK3iHwvGbSmSqkIKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
